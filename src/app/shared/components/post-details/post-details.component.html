@@ -1,0 +1,19 @@
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <div class="card shadow rounded-lg" *ngIf="postObj">
+        <div class="card-body">
+            <div class="card-header">
+                <h2 class="text-center">{{postObj.title}}</h2>
+            </div>
+            <div class="card-body">
+                <p>{{postObj.content}}</p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+                <button mat-raised-button color="primary" class="mr-2" routerLink="edit">Edit</button>
+                <button mat-raised-button color="warn" (click)="onRemove()">Remove</button>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
